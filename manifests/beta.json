@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "tag": "v1.0.0",
-  "version": "1.0.0",
+  "tag": "v1.0.1",
+  "version": "1.0.1",
   "channel": "stable",
   "prerelease": false,
-  "pub_date": "2026-12-26T15:42:14Z",
+  "pub_date": "2026-12-26T16:10:06Z",
   "min_required_version": "",
-  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v1.0.0",
-  "notes": "### 新功能\n- 新增实时预览窗口、呈像着色器并打磨分镜与音频编排\n\n### 其他优化\n- docs(架构与规范): 同步最新分层架构手册、设计系统与协作约定\n- refactor(视图架构): 按领域拆分主视图 10 子模块、抽离主题原语并实现零深拷贝有界灯箱\n- perf(渲染与声学): 引入三槽离屏回读、Shelf-LRU 文字图集、惰性纹理回收与后台音频预热\n- perf(同步与存储): 落地 DPAPI 凭据保护、OAuth 单飞续期与按实体键串行执行器\n- build(发布工程): 统一 macOS 12.0 最小部署目标并补充更新公钥构建告警\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v1.0.0-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n- **Windows (x64)**：下载 `Poko-v1.0.0-windows-x86_64.zip` 并解压，双击 `Poko\\Poko.exe` 即可运行。\n",
+  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v1.0.1",
+  "notes": "### 新功能\n- 升级真蜡笔压纹字与白油画棒毛边实验室\n- 优化拖拽镜头、复选框着色与音频节拍\n\n### 问题修复\n- 根除在途建卡与脏编辑双路竞态、惰性项目通知雪崩及跨项目附件死循环拉取\n\n### 其他优化\n- perf(协议与规模化): 统一全接口 401 单飞续期重试并实现百人成员表 Arc 零拷贝与 O(1) 索引\n- perf(并发调度): 拆分三级隔离网络线程池、实现切项目单飞合并与大组织哨兵拉取限流\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v1.0.1-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n- **Windows (x64)**：下载 `Poko-v1.0.1-windows-x86_64.zip` 并解压，双击 `Poko\\Poko.exe` 即可运行。\n",
   "notes_highlights": [
-    "新增实时预览窗口、呈像着色器并打磨分镜与音频编排",
-    "docs(架构与规范): 同步最新分层架构手册、设计系统与协作约定",
-    "refactor(视图架构): 按领域拆分主视图 10 子模块、抽离主题原语并实现零深拷贝有…",
-    "perf(渲染与声学): 引入三槽离屏回读、Shelf-LRU 文字图集、惰性纹理回收与后台…"
+    "升级真蜡笔压纹字与白油画棒毛边实验室",
+    "优化拖拽镜头、复选框着色与音频节拍",
+    "根除在途建卡与脏编辑双路竞态、惰性项目通知雪崩及跨项目附件死循环拉取",
+    "perf(协议与规模化): 统一全接口 401 单飞续期重试并实现百人成员表 Arc 零拷贝…"
   ],
   "platforms": {
     "macos-aarch64": {
-      "asset_name": "Poko-v1.0.0-macos-arm64.dmg",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.0.0/Poko-v1.0.0-macos-arm64.dmg",
+      "asset_name": "Poko-v1.0.1-macos-arm64.dmg",
+      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.0.1/Poko-v1.0.1-macos-arm64.dmg",
       "fallback_urls": [],
-      "size": 24789975,
-      "sha256": "d747a6b6d7d401089c344019604da59ce990d6623f2f393c11081484369a0672",
-      "signature": "d1bzDnYA5A1lVUe4WlGCkDz42ArsazbP/+hlu0cyk7gg6tY4gejltVw5tCxbEW2j9xumG/1/arEPh3XQBZlqAg=="
+      "size": 24830836,
+      "sha256": "098a6b5263be9a3d3bb51d69df7cc71753c839a205372d386935cdae94740dc1",
+      "signature": "pgCmmIo4p6Rhxd+6FHXAYpX/TBRPJAdEPBKM8ibjm3JClN95JF79YNkii1oFJU76oQ0sVilUG45Ur03OJFA8Bw=="
     },
     "windows-x86_64": {
-      "asset_name": "Poko-v1.0.0-windows-x86_64.zip",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.0.0/Poko-v1.0.0-windows-x86_64.zip",
+      "asset_name": "Poko-v1.0.1-windows-x86_64.zip",
+      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.0.1/Poko-v1.0.1-windows-x86_64.zip",
       "fallback_urls": [],
-      "size": 30798744,
-      "sha256": "a7dbeba19b1b4a403fcbfd9a6f0b453bd1a97cbfa2048aa16469500b3330da2a",
-      "signature": "wE+aDE986rqpsxKjSwN5j8BjAgND1zgdeUDibMO/weNL6+yhbCxEWz97z+uqZOuZ/92M0W9WOU3LujlSihNWAQ=="
+      "size": 30839599,
+      "sha256": "db5c6f28e68a87f7e28de8048b52a717a418e71a2ebb625ab23212c929bd6fb8",
+      "signature": "Wt3+3T0W02WFAuC8n62Y/VEmkZ+GXdad7oo8FeqzFxAOb7dmq2gUrctEMBdeDatSelW5AANMY6+/k7gGJ8z7AA=="
     }
   }
 }
