@@ -1,35 +1,34 @@
 {
   "schema_version": 1,
-  "tag": "v1.0.1",
-  "version": "1.0.1",
+  "tag": "v1.0.2",
+  "version": "1.0.2",
   "channel": "stable",
   "prerelease": false,
-  "pub_date": "2026-12-26T16:10:06Z",
+  "pub_date": "2026-12-26T17:49:31Z",
   "min_required_version": "",
-  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v1.0.1",
-  "notes": "### 新功能\n- 升级真蜡笔压纹字与白油画棒毛边实验室\n- 优化拖拽镜头、复选框着色与音频节拍\n\n### 问题修复\n- 根除在途建卡与脏编辑双路竞态、惰性项目通知雪崩及跨项目附件死循环拉取\n\n### 其他优化\n- perf(协议与规模化): 统一全接口 401 单飞续期重试并实现百人成员表 Arc 零拷贝与 O(1) 索引\n- perf(并发调度): 拆分三级隔离网络线程池、实现切项目单飞合并与大组织哨兵拉取限流\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v1.0.1-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n- **Windows (x64)**：下载 `Poko-v1.0.1-windows-x86_64.zip` 并解压，双击 `Poko\\Poko.exe` 即可运行。\n",
+  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v1.0.2",
+  "notes": "### 新功能\n- 更新 28.8s 欢迎视频与 promo-studio 渲染音频\n- 重构项目优先即点即现蜡笔引导与手绘玩法清单\n- 完善无框微蜡纹引导实验室与胶囊避让交互\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v1.0.2-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n- **Windows (x64)**：下载 `Poko-v1.0.2-windows-x86_64.zip` 并解压，双击 `Poko\\Poko.exe` 即可运行。\n",
   "notes_highlights": [
-    "升级真蜡笔压纹字与白油画棒毛边实验室",
-    "优化拖拽镜头、复选框着色与音频节拍",
-    "根除在途建卡与脏编辑双路竞态、惰性项目通知雪崩及跨项目附件死循环拉取",
-    "perf(协议与规模化): 统一全接口 401 单飞续期重试并实现百人成员表 Arc 零拷贝…"
+    "更新 28.8s 欢迎视频与 promo-studio 渲染音频",
+    "重构项目优先即点即现蜡笔引导与手绘玩法清单",
+    "完善无框微蜡纹引导实验室与胶囊避让交互"
   ],
   "platforms": {
     "macos-aarch64": {
-      "asset_name": "Poko-v1.0.1-macos-arm64.dmg",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.0.1/Poko-v1.0.1-macos-arm64.dmg",
+      "asset_name": "Poko-v1.0.2-macos-arm64.dmg",
+      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.0.2/Poko-v1.0.2-macos-arm64.dmg",
       "fallback_urls": [],
-      "size": 24830836,
-      "sha256": "098a6b5263be9a3d3bb51d69df7cc71753c839a205372d386935cdae94740dc1",
-      "signature": "pgCmmIo4p6Rhxd+6FHXAYpX/TBRPJAdEPBKM8ibjm3JClN95JF79YNkii1oFJU76oQ0sVilUG45Ur03OJFA8Bw=="
+      "size": 31609149,
+      "sha256": "390c90496f6bb0e0592242e3b37a1585b58bb996385deb0085ae211862dd6f06",
+      "signature": "eCEXL9W9zIvG49qGvwIF/roPe5AeUsieDbuUTZ5xKbp6f28hSONGkD+HXW8RsB4kb2X9TEBlJvbSgg3R7WMnCA=="
     },
     "windows-x86_64": {
-      "asset_name": "Poko-v1.0.1-windows-x86_64.zip",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.0.1/Poko-v1.0.1-windows-x86_64.zip",
+      "asset_name": "Poko-v1.0.2-windows-x86_64.zip",
+      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.0.2/Poko-v1.0.2-windows-x86_64.zip",
       "fallback_urls": [],
-      "size": 30839599,
-      "sha256": "db5c6f28e68a87f7e28de8048b52a717a418e71a2ebb625ab23212c929bd6fb8",
-      "signature": "Wt3+3T0W02WFAuC8n62Y/VEmkZ+GXdad7oo8FeqzFxAOb7dmq2gUrctEMBdeDatSelW5AANMY6+/k7gGJ8z7AA=="
+      "size": 37593579,
+      "sha256": "03486a9518ece5459eaed1bf0efc045b1c7aac1317f72a161404bb2115a07940",
+      "signature": "tLklEh3vwPmxfV+YrusyBdLYGjk/tJAs8KdKIl15nXxDge57QD0vi5DEPgCJhRCWo2IhhboWJB1AgN8pdjVPBA=="
     }
   }
 }
