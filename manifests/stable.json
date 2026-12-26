@@ -1,34 +1,35 @@
 {
   "schema_version": 1,
-  "tag": "v0.13.0",
-  "version": "0.13.0",
+  "tag": "v0.14.0",
+  "version": "0.14.0",
   "channel": "stable",
   "prerelease": false,
-  "pub_date": "2026-12-26T09:38:50Z",
+  "pub_date": "2026-12-26T12:58:23Z",
   "min_required_version": "",
-  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v0.13.0",
-  "notes": "### 新功能\n- 优化音效、图标字体图集与主题过渡渲染\n\n### 其他优化\n- chore(宣传片): 更新渲染后的视频、音频与分镜预览图\n- style(引导与界面): 润色新手引导文案并微调轨道栏布局\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v0.13.0-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n- **Windows (x64)**：下载 `Poko-v0.13.0-windows-x86_64.zip` 并解压，双击 `Poko\\Poko.exe` 即可运行。\n",
+  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v0.14.0",
+  "notes": "### 新功能\n- 落地双槽指派、附件清单评论同步、气泡进度彗星弧与胶囊动效规范\n- 支持 2K 交付模式、CRF 码率控制与文字图集着色优化\n\n### 问题修复\n- 为表格多工作表标签栏补充限高与滚轮纵向滚动\n\n### 其他优化\n- chore(宣传片): 更新 2K 60fps 欢迎视频、分镜预览图与解码尺寸校验\n- ci(发布): 新增跨平台一键发布脚本并改为仅按版本标签触发构建\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v0.14.0-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n- **Windows (x64)**：下载 `Poko-v0.14.0-windows-x86_64.zip` 并解压，双击 `Poko\\Poko.exe` 即可运行。\n",
   "notes_highlights": [
-    "优化音效、图标字体图集与主题过渡渲染",
-    "chore(宣传片): 更新渲染后的视频、音频与分镜预览图",
-    "style(引导与界面): 润色新手引导文案并微调轨道栏布局"
+    "落地双槽指派、附件清单评论同步、气泡进度彗星弧与胶囊动效规范",
+    "支持 2K 交付模式、CRF 码率控制与文字图集着色优化",
+    "为表格多工作表标签栏补充限高与滚轮纵向滚动",
+    "chore(宣传片): 更新 2K 60fps 欢迎视频、分镜预览图与解码尺寸校验"
   ],
   "platforms": {
     "macos-aarch64": {
-      "asset_name": "Poko-v0.13.0-macos-arm64.dmg",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v0.13.0/Poko-v0.13.0-macos-arm64.dmg",
+      "asset_name": "Poko-v0.14.0-macos-arm64.dmg",
+      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v0.14.0/Poko-v0.14.0-macos-arm64.dmg",
       "fallback_urls": [],
-      "size": 25724430,
-      "sha256": "f00239fa374df6d696ac8145139afa6e391eb6f172a7c11cee87ee2e7310b6cf",
-      "signature": "GxltBn6k/p8zl9SVwoXK8RhM7DT9jOi3Ev6Vj1GaP3FAvpNP2uHrKg3Q4TVhfRMiHMWzWl1lLWDpv/lClonaAw=="
+      "size": 24762547,
+      "sha256": "75b1862a27720b40581e67f29a8d7398a7c1ec81502e0447f02032b8d9326837",
+      "signature": "n+h0FFy/ygVe7BEh9nUKjVJQnwe+SEoyTPlEWRXDCPNw1ZjQF+CSN3GL42BFliFcvQhuD2nsK0J6DNg/yeTKBw=="
     },
     "windows-x86_64": {
-      "asset_name": "Poko-v0.13.0-windows-x86_64.zip",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v0.13.0/Poko-v0.13.0-windows-x86_64.zip",
+      "asset_name": "Poko-v0.14.0-windows-x86_64.zip",
+      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v0.14.0/Poko-v0.14.0-windows-x86_64.zip",
       "fallback_urls": [],
-      "size": 31583131,
-      "sha256": "d39136f1583668aaeccc2620a150b33e997bfaf44d75438c40fb44f2ca76f6fb",
-      "signature": "Ak5MfFqcL6IUqL7lIk8DQlgbDTSIhX+r4b7wpXnb/snD2NUaQ3TM7Qdyi7ee5QheOkV6fO/UoZFHOnMged3iCg=="
+      "size": 30711270,
+      "sha256": "eb89ba0b5bdfcaba4f22e03085c0f9e0ebca51fe6941d87f19fbcc06fd32b5a1",
+      "signature": "6zSN0D/GCFA84Sson2CZkjf//wVbZ8BSNjb0jWcNgFQJTbSQX29tX5yseQfUdLpI/7P6ihY74Bpcd71+v4sWAg=="
     }
   }
 }
