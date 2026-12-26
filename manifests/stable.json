@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "tag": "v0.10.0",
-  "version": "0.10.0",
+  "tag": "v0.11.0",
+  "version": "0.11.0",
   "channel": "stable",
   "prerelease": false,
-  "pub_date": "2026-12-26T04:44:33Z",
+  "pub_date": "2026-12-26T08:09:53Z",
   "min_required_version": "",
-  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v0.10.0",
-  "notes": "### 新功能\n- 升级双端 CI 支持 Token 秒级预检、REST 原子发布与签名清单\n- 实现静态清单、ETag 缓存、断点续传、Ed25519 验签与 7 路主题更新浮卡\n- 升级通知云离屏 GPU 渲染、SVG 分层糖果图标与星轨环着色\n- 内嵌开源卡通字体并统一跨平台 7 路主题字体回退\n- 升级欢迎视频与 promo-studio 渲染并抽离流式 SHA-256 校验\n- 每次推送分支自动递增版本号并触发双端发版\n- 支持标准 SemVer 破坏性提交自动升级主版本号\n- 全面迁移至 GitHub Releases 自动更新与双端 CI 发版流水线\n- 重构团队总览 Orbit 3D 土星斜环舱布局、渲染与交互\n- 升级欢迎视频并支持 Windows 原生播放与内容指纹重播\n- 优化弹跳展开动画与最小缩放半径\n- 新增裁剪区域并优化网格布局与云朵边界\n\n### 问题修复\n- 兼容 ring PKCS#8 v2 Ed25519 私钥并自动转换为 OpenSSL v1 格式\n- 补充 macOS 模块 WelcomeVideoSurface 导入修复编译失败\n- 修复 GitHub Actions Tag 触发通配符\n- Windows 关闭按钮直接退出、移除悬浮抢焦点并修复通知云阴影裁剪\n- 禁用系统边框阴影与背景材质\n\n### 其他优化\n- chore(宣传片): 更新 promo-studio 渲染源码、字体与输出素材并忽略构建产物\n- chore(宣传片): 新增 promo-studio 工作区文件\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v0.10.0-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n- **Windows (x64)**：下载 `Poko-v0.10.0-windows-x86_64.zip` 并解压，双击 `Poko\\Poko.exe` 即可运行。\n",
+  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v0.11.0",
+  "notes": "### 新功能\n- 新增 5 页 26 步手绘干粉笔新手引导系统与专属轻音效\n- 升级详情预览与附件灯箱统一弹簧物理进出场动效\n- 升级 20s 欢迎宣传片与 promo-studio 渲染并简化播放浮层\n\n### 其他优化\n- perf(团队): 加固多项目同步数据安全、团队视图渲染物理性能与状态瘦身\n- perf(输入): 加固输入编辑、粘贴建泡、异步持久化与图片缓存流水线\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v0.11.0-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n- **Windows (x64)**：下载 `Poko-v0.11.0-windows-x86_64.zip` 并解压，双击 `Poko\\Poko.exe` 即可运行。\n",
   "notes_highlights": [
-    "升级双端 CI 支持 Token 秒级预检、REST 原子发布与签名清单",
-    "实现静态清单、ETag 缓存、断点续传、Ed25519 验签与 7 路主题更新浮卡",
-    "升级通知云离屏 GPU 渲染、SVG 分层糖果图标与星轨环着色",
-    "内嵌开源卡通字体并统一跨平台 7 路主题字体回退"
+    "新增 5 页 26 步手绘干粉笔新手引导系统与专属轻音效",
+    "升级详情预览与附件灯箱统一弹簧物理进出场动效",
+    "升级 20s 欢迎宣传片与 promo-studio 渲染并简化播放浮层",
+    "perf(团队): 加固多项目同步数据安全、团队视图渲染物理性能与状态瘦身"
   ],
   "platforms": {
     "macos-aarch64": {
-      "asset_name": "Poko-v0.10.0-macos-arm64.dmg",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v0.10.0/Poko-v0.10.0-macos-arm64.dmg",
+      "asset_name": "Poko-v0.11.0-macos-arm64.dmg",
+      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v0.11.0/Poko-v0.11.0-macos-arm64.dmg",
       "fallback_urls": [],
-      "size": 21776972,
-      "sha256": "4dafa9fb1ec7b7a79f293865032b2fef04ca307cde3d2cb61007ab328351e375",
-      "signature": "GsDfbLr1IgmYY+wzMr6te3UHPsnN2CC9fnxT/dw84hals3ufjiZvioEKsb2dBOMklJLR2IMHdjK8OVaEsdgtCg=="
+      "size": 24330487,
+      "sha256": "8924b854c6d138ea989f60f3ecc18fd25818dd7e507d513f8884c50b44773e3e",
+      "signature": "9VSgbjie6Z/Texe1UeIPwundwaynDvaYMfv544kkI2HNMYZw31EB4UDSDAaDIlLIW/CZBbSAq+J77iU9Ny0yDQ=="
     },
     "windows-x86_64": {
-      "asset_name": "Poko-v0.10.0-windows-x86_64.zip",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v0.10.0/Poko-v0.10.0-windows-x86_64.zip",
+      "asset_name": "Poko-v0.11.0-windows-x86_64.zip",
+      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v0.11.0/Poko-v0.11.0-windows-x86_64.zip",
       "fallback_urls": [],
-      "size": 27637297,
-      "sha256": "9f603fb60c8f0093442f79f661579315fdd3bbd1c4e1f3153563c3f5f3ff5c00",
-      "signature": "XVHRuQkXkBwaE5YvQ1WnNp+HtoangvZxXR6Uct17357x/awpVVhQZxQkmxBEZSJtBWxG/RgM58TWgnlfazTmAA=="
+      "size": 30212295,
+      "sha256": "f63cef6bf9ff5ca13fa43d1691d16728285a38ae709b7b85e9caa0448630fa16",
+      "signature": "lZOcLAuYdSWl05L9f/aPR6/tYj0b/sTm+sa1pt8498+bUwthb9q67/tSc47x4lpBiRyhRPiqs+wiJY3oMdPzAw=="
     }
   }
 }
