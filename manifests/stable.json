@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "tag": "v1.1.0",
-  "version": "1.1.0",
+  "tag": "v1.2.0",
+  "version": "1.2.0",
   "channel": "stable",
   "prerelease": false,
-  "pub_date": "2026-12-27T06:31:21Z",
+  "pub_date": "2026-12-27T15:17:22Z",
   "min_required_version": "",
-  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v1.1.0",
-  "notes": "### 新功能\n- 升级 25.6s 爵士版宣传片与星轨胶囊进度环并新增播完 Q 弹开始按钮\n- 引入统一界面曲面门控引擎并完善项目筛选引导锚点\n- 支持纯本地快速上手项目隔离、多附件追加管理与 OAuth 默认地址校验\n- 升级团队总览海底生态礁石舞台并优化大规模视口裁剪性能\n\n### 问题修复\n- 隔离 Debug 数据目录并支持只读权限自愈与原子重命名重试\n\n### 其他优化\n- build(发布工程): 支持 Beta 尝鲜预发布发版、SemVer 通道分发与更新冷却节流\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v1.1.0-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n- **Windows (x64)**：下载 `Poko-v1.1.0-windows-x86_64.zip` 并解压，双击 `Poko\\Poko.exe` 即可运行。\n",
+  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v1.2.0",
+  "notes": "### 新功能\n- 新增无框「啵可破泡」主题启动页并异步预热渲染管线\n- 扩充快速上手示例并补齐任务列表与项目快跳云朵蜡笔引导\n- 升级项目快跳与泳道任务云朵、糖豆弹簧物理、动态状态筛选及外观页签默认项\n- 打通@成员评论未读通知同步、精准跳转评论区与分页拉取\n- 实现20气泡自适应缩放、高频成员动态配额、星环多环协调与糖豆弹性物理\n- 新增多状态糖豆图标集、启动剧场矢量图标与 7 路主题糖豆动态阴影令牌\n- 优化主题切换音效为柔和温润音色\n\n### 其他优化\n- docs(协作规范): 补充浮层进出场物理、滚轮隔离与描边缩放约束\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v1.2.0-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n- **Windows (x64)**：下载 `Poko-v1.2.0-windows-x86_64.zip` 并解压，双击 `Poko\\Poko.exe` 即可运行。\n",
   "notes_highlights": [
-    "升级 25.6s 爵士版宣传片与星轨胶囊进度环并新增播完 Q 弹开始按钮",
-    "引入统一界面曲面门控引擎并完善项目筛选引导锚点",
-    "支持纯本地快速上手项目隔离、多附件追加管理与 OAuth 默认地址校验",
-    "升级团队总览海底生态礁石舞台并优化大规模视口裁剪性能"
+    "新增无框「啵可破泡」主题启动页并异步预热渲染管线",
+    "扩充快速上手示例并补齐任务列表与项目快跳云朵蜡笔引导",
+    "升级项目快跳与泳道任务云朵、糖豆弹簧物理、动态状态筛选及外观页签默认项",
+    "打通@成员评论未读通知同步、精准跳转评论区与分页拉取"
   ],
   "platforms": {
     "macos-aarch64": {
-      "asset_name": "Poko-v1.1.0-macos-arm64.dmg",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.1.0/Poko-v1.1.0-macos-arm64.dmg",
+      "asset_name": "Poko-v1.2.0-macos-arm64.dmg",
+      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.2.0/Poko-v1.2.0-macos-arm64.dmg",
       "fallback_urls": [],
-      "size": 30330957,
-      "sha256": "7b2d3363704deb4efe61ad865d7f703629f588ec20858ac9fde1f1afa460467d",
-      "signature": "uUBYX4uYUWhhW/31vsUb+8NV4iqB7Uz46dd2jZuADCf53yWUAFUb7hG0r7lC90n+/w7Ts2KW32tBXNuFzMZ6CQ=="
+      "size": 30563983,
+      "sha256": "a30280e5a52017f219bb22e7fc50467fad988a6e93cee5c9ba95515da7ef5b1c",
+      "signature": "a/xi8QEkv9HosTAPkZm/DsJk4Pv39cYaKr96/W7+EnXWgYI1lnBHmQObYAIQ6E1lVPgcbzeH5jRMJvofs793Ag=="
     },
     "windows-x86_64": {
-      "asset_name": "Poko-v1.1.0-windows-x86_64.zip",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.1.0/Poko-v1.1.0-windows-x86_64.zip",
+      "asset_name": "Poko-v1.2.0-windows-x86_64.zip",
+      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.2.0/Poko-v1.2.0-windows-x86_64.zip",
       "fallback_urls": [],
-      "size": 36366516,
-      "sha256": "d4149d323a1020bb1081b686859333a9bca195229b6a1c36253488612a22d02e",
-      "signature": "p88ByvvPsj/9h0oMxnDsn1S3UhuxWwAp75sBLDloV3eP0SjuBzY8Fp05tvbzGWCmtD4pu+kha5gn1D0YIWzzCg=="
+      "size": 36616185,
+      "sha256": "01ac97aa379aa2bc75312fbdc19c74faa4a5867cc82df70c85499fca870bb337",
+      "signature": "CFA/RXZhGUT04stkr2eTQ+hL7k7X3z0HNmq4y//xvffeP/i5OIAk5vnbKwT3b9NQWIwElS89QLVq2rHbepMfAA=="
     }
   }
 }
