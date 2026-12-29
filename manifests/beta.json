@@ -1,35 +1,27 @@
 {
   "schema_version": 1,
-  "tag": "v1.2.2-beta.1",
-  "version": "1.2.2-beta.1",
+  "tag": "v1.2.2-beta.2",
+  "version": "1.2.2-beta.2",
   "channel": "beta",
   "prerelease": true,
-  "pub_date": "2026-12-29T06:10:55Z",
+  "pub_date": "2026-12-29T09:55:17Z",
   "min_required_version": "",
-  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v1.2.2-beta.1",
-  "notes": "### 新功能\n- 完善主视图、面板浮层与全主题交互样式\n- 扩展六向通知锚点并重构通知云朵浮窗\n- 新增四角热区探头窗与顶部拖拽投递半母泡\n\n### 问题修复\n- 增强远端接口解析与 OAuth 授权域名对齐\n\n### 其他优化\n- style(文案): 统一文档预览、灯箱与引导提示文案风格\n- perf(启动): 新增 GPU 预热管线与静默启动热区检测\n- docs(规范): 更新架构手册、设计系统与视觉自检规范\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v1.2.2-beta.1-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n- **Windows (x64)**：下载 `Poko-v1.2.2-beta.1-windows-x86_64.zip` 并解压，双击 `Poko\\Poko.exe` 即可运行。\n",
+  "release_url": "https://github.com/ChancesLee/todo-releases/releases/tag/v1.2.2-beta.2",
+  "notes": "### 新功能\n- 新增圆扇实验开关并适配悬停、滚轮与HUD\n- 接入贴角圆扇透明窗口、帧同步与显隐联动\n- 新增贴角圆扇软体膜状态与弧内布局约束\n- 支持贴角圆扇裁剪及七主题外弧描边阴影\n- 补齐评论发送状态合并与失败提示显示\n- 支持按双平台或单平台触发云端发版\n\n### 问题修复\n- 补齐 Windows 常量并消除未使用变量警告\n- 补全标签注释重拉与 API 回退读取\n- 解耦项目坞热区与位移防止光标闪烁\n- 优化通知去重折叠与云朵浮窗常驻切换\n\n### 其他优化\n- docs(规范): 补充运行时性能、后台自愈与持久化约束\n- refactor(热区): 优化边缘热区判定与探头窗样式联动\n- refactor(渲染): 抽取帧节奏器并优化热区动画推进\n- docs(技能): 新增漫绘宣传片分镜与视觉动效规范\n\n### 安装说明\n- **macOS (Apple Silicon)**：下载 `Poko-v1.2.2-beta.2-macos-arm64.dmg` 并双击打开，将 **Poko** 拖入右侧 **「应用程序」** 文件夹后再启动。\n",
   "notes_highlights": [
-    "完善主视图、面板浮层与全主题交互样式",
-    "扩展六向通知锚点并重构通知云朵浮窗",
-    "新增四角热区探头窗与顶部拖拽投递半母泡",
-    "增强远端接口解析与 OAuth 授权域名对齐"
+    "新增圆扇实验开关并适配悬停、滚轮与HUD",
+    "接入贴角圆扇透明窗口、帧同步与显隐联动",
+    "新增贴角圆扇软体膜状态与弧内布局约束",
+    "支持贴角圆扇裁剪及七主题外弧描边阴影"
   ],
   "platforms": {
     "macos-aarch64": {
-      "asset_name": "Poko-v1.2.2-beta.1-macos-arm64.dmg",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.2.2-beta.1/Poko-v1.2.2-beta.1-macos-arm64.dmg",
+      "asset_name": "Poko-v1.2.2-beta.2-macos-arm64.dmg",
+      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.2.2-beta.2/Poko-v1.2.2-beta.2-macos-arm64.dmg",
       "fallback_urls": [],
-      "size": 30847393,
-      "sha256": "0e08223ac8a115f22ce2338226c586aaa2375a30b5667871981c365272a3b953",
-      "signature": "5wHDgMlZPifl+lBZE4MVzbwDmBeC6rnS8xQj2HF5nNv6vTdQekBFoUAelQezy0aiLiSFGas+XR8/GRnQkgbVCg=="
-    },
-    "windows-x86_64": {
-      "asset_name": "Poko-v1.2.2-beta.1-windows-x86_64.zip",
-      "url": "https://github.com/ChancesLee/todo-releases/releases/download/v1.2.2-beta.1/Poko-v1.2.2-beta.1-windows-x86_64.zip",
-      "fallback_urls": [],
-      "size": 36960099,
-      "sha256": "82a735f46ed3efc5b2267f3dde7e7ebd113d02475670c3cee114e469370df64c",
-      "signature": "7xbX4vH6x7JNf1/B19bPBNWOSWZjk4BQk5tnqVSn7Xf5rxIQj/AlJUSoRjPzvCcTfStUFrlC9SNygLBbQSURDg=="
+      "size": 30955569,
+      "sha256": "99ac8635d33ad0b8d80ba54a88075a40a898b68e8f709c0d7fbc0ca31ff0cb57",
+      "signature": "S5obNZJwHq9mkf+4ftUB70wZjffw3dsVat5/L3QfIz4fdH3u0zrwkHtwCpPFC4kLPs/aXh7JZLl6T6Avh+vjDg=="
     }
   }
 }
